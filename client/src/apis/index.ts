@@ -1,0 +1,1 @@
+export const API_GETALLPOST="https://localhost:8080/posts"
